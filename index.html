@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>University Landing Pages</title>
+  <link rel="stylesheet" href="styles.css" />
+
+  <style>
+    body {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      padding: 20px;
+      background: linear-gradient(135deg, #f6f9ff, #eef3ff);
+      font-family: Inter, sans-serif;
+    }
+    .home-container {
+      background: #fff;
+      padding: 30px;
+      border-radius: 14px;
+      text-align: center;
+      width: 100%;
+      max-width: 600px;
+      box-shadow: 0 6px 20px rgba(12,30,80,0.08);
+    }
+    h1 {
+      margin-bottom: 10px;
+      font-size: 28px;
+      font-weight: 700;
+    }
+    p {
+      color: #555;
+      margin-bottom: 25px;
+    }
+    .btn-container {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 15px;
+      margin-top: 20px;
+    }
+    .btn-home {
+      padding: 12px 20px;
+      background: #0b5cff;
+      color: white;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: 600;
+      display: inline-block;
+      transition: 0.2s ease;
+    }
+    .btn-home:hover {
+      background: #0a4bd1;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="home-container">
+    <h1>University Landing Pages</h1>
+    <p>Select a landing page to view:</p>
+
+    <div class="btn-container">
+      <a href="uni-a.html" class="btn-home">University A Landing Page</a>
+      <a href="uni-b.html" class="btn-home">University B Landing Page</a>
+    </div>
+  </div>
+</body>
+</html>
