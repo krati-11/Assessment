@@ -1,0 +1,8 @@
+{
+  "universityId": "uniB",
+  "fees": [
+    {"course":"BSc Data Science", "range":"₹1.8L - ₹2.8L per year"},
+    {"course":"M.Tech AI", "range":"₹2.5L - ₹4.0L per year"},
+    {"course":"BA Journalism", "range":"₹0.6L - ₹1.2L per year"}
+  ]
+}

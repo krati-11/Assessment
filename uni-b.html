@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>XYZ International University — Admissions</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <div class="brand">
+        <div class="logo">BIU</div>
+        <div>
+          <div style="font-weight:700">XYZ International University</div>
+          <div class="small">Data Science • AI • Media</div>
+        </div>
+      </div>
+      <nav class="nav"><a href="#overview">Overview</a><a href="#courses">Courses</a></nav>
+    </header>
+
+    <main class="hero">
+      <div class="hero-left card">
+        <h1>Industry-linked programs that get you hired</h1>
+        <div id="overview" class="lead">Loading overview...</div>
+
+        <div class="ctas">
+          <button class="btn btn-primary" onclick="openFeesModal('universityB')">Check Course-wise Fees</button>
+          <a class="btn btn-outline" href="#" onclick="alert('Brochure download would start — replace with real file')">Download Brochure</a>
+          <button class="btn btn-outline" onclick="document.getElementById('lead-name').scrollIntoView({behavior:'smooth'})">Apply Now</button>
+        </div>
+
+        <section style="margin-top:14px">
+          <div class="section-title">Courses</div>
+          <ul id="courses" class="list">Loading courses...</ul>
+        </section>
+
+        <div style="margin-top:12px" class="grid-3">
+          <div class="card"><div class="section-title">Placements</div><div id="placements">Loading...</div></div>
+          <div class="card"><div class="section-title">Facilities</div><ul id="facilities" class="list">Loading...</ul></div>
+          <div class="card"><div class="section-title">Why Choose Us</div><div class="small">Project based learning and top-tier industry mentors.</div></div>
+        </div>
+      </div>
+
+      <aside class="hero-right card">
+        <div style="font-weight:700;margin-bottom:8px">Get in touch</div>
+        <form id="lead-form-B" class="lead-form" onsubmit="event.preventDefault(); submitLead(this);">
+          <input id="lead-name" class="input" name="name" placeholder="Full name" required />
+          <input class="input" type="email" name="email" placeholder="Email" required />
+          <input class="input" name="phone" placeholder="Phone (10-digit)" required />
+          <select name="state" class="input" required>
+            <option value="">Select State</option>
+            <option>Delhi</option><option>Maharashtra</option><option>Karnataka</option><option>Tamil Nadu</option>
+          </select>
+          <select name="course" class="input" required>
+            <option value="">Course interested</option>
+            <option>BSc Data Science</option>
+            <option>M.Tech AI</option>
+            <option>BA Journalism</option>
+          </select>
+          <select name="intake" class="input" required>
+            <option value="">Intake year</option>
+            <option>2025</option><option>2026</option><option>2027</option>
+          </select>
+          <label class="small"><input type="checkbox" name="consent" value="yes" /> I agree to be contacted for admissions.</label>
+          <button class="btn btn-primary" type="submit">Submit</button>
+        </form>
+      </aside>
+    </main>
+
+    <div class="footer">XYZ International University — © <span id="year"></span></div>
+  </div>
+
+  <!-- Modal -->
+  <div id="modal-backdrop" class="modal-backdrop" style="display:none;">
+    <div class="modal">
+      <div class="modal-header">
+        <div class="modal-title">Fees</div>
+        <button class="modal-close small">Close</button>
+      </div>
+      <div class="fees-list"></div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast"></div>
+
+  <script src="scripts.js"></script>
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    loadUniversityData('uniB');
+  </script>
+</body>
+</html>

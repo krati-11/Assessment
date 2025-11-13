@@ -1,0 +1,28 @@
+{
+  "universities": [
+    {
+      "id": "uniA",
+      "name": "ABC Private University",
+      "overview": "ABC Private University is a research-led private university offering engineering, commerce and arts.",
+      "courses": [
+        {"code":"B.Tech","name":"B.Tech Computer Science"},
+        {"code":"MBA","name":"MBA - Finance"},
+        {"code":"BBA","name":"BBA - Marketing"}
+      ],
+      "placements": {"avgPackage":"6.5 LPA", "topRecruiters":["TCS","Infosys","Cognizant"]},
+      "facilities": ["Hostel", "Labs", "Library", "Sports Complex"]
+    },
+    {
+      "id": "uniB",
+      "name": "XYZ International University",
+      "overview": "XYZ International University focuses on industry-aligned programs and strong placement support.",
+      "courses": [
+        {"code":"BSc","name":"BSc Data Science"},
+        {"code":"M.Tech","name":"M.Tech AI"},
+        {"code":"BA","name":"BA Journalism"}
+      ],
+      "placements": {"avgPackage":"7.2 LPA", "topRecruiters":["Amazon","Accenture","HCL"]},
+      "facilities": ["Innovation Hub", "Gym", "Auditorium"]
+    }
+  ]
+}

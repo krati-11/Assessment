@@ -1,0 +1,102 @@
+/* styles.css - clean responsive layout for landing pages */
+:root{
+  --brand:#0b5cff;
+  --muted:#666;
+  --card-bg:#fff;
+  --max-width:1100px;
+  font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+}
+
+*{box-sizing:border-box}
+body{
+  margin:0;
+  background:linear-gradient(180deg,#f7f9ff 0%, #ffffff 100%);
+  color:#111;
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+  line-height:1.5;
+}
+
+.container{
+  max-width:var(--max-width);
+  margin:24px auto;
+  padding:16px;
+}
+
+.header{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:16px;
+  margin-bottom:18px;
+}
+.brand{
+  display:flex;align-items:center;gap:12px;
+}
+.brand .logo{
+  width:48px;height:48px;border-radius:8px;background:var(--brand);display:flex;align-items:center;justify-content:center;color:#fff;font-weight:700;
+}
+.nav a{margin-left:12px;color:var(--muted);text-decoration:none}
+
+.hero{
+  display:grid;
+  grid-template-columns: 1fr;
+  gap:18px;
+  align-items:center;
+  background:var(--card-bg);
+  padding:20px;
+  border-radius:12px;
+  box-shadow:0 6px 20px rgba(12,30,80,0.06);
+}
+
+@media(min-width:900px){
+  .hero{grid-template-columns: 1fr 420px}
+}
+
+.hero-left h1{margin:0;font-size:clamp(20px,3.2vw,34px);}
+.lead{color:var(--muted);margin:8px 0 16px}
+
+.ctas{display:flex;gap:10px;flex-wrap:wrap}
+.btn{
+  padding:10px 14px;border-radius:8px;border:0;cursor:pointer;font-weight:600;
+}
+.btn-primary{background:var(--brand);color:#fff}
+.btn-outline{background:transparent;border:1px solid rgba(11,92,255,0.12);color:var(--brand)}
+
+.card{
+  background:var(--card-bg);
+  border-radius:10px;
+  padding:16px;
+  box-shadow:0 2px 12px rgba(12,30,80,0.04);
+}
+
+.hero-right .lead-form{display:flex;flex-direction:column;gap:10px}
+.input,select{padding:10px;border-radius:8px;border:1px solid #e6e9f0}
+.small{font-size:13px;color:var(--muted)}
+
+/* Features sections */
+.grid-3{
+  display:grid;
+  grid-template-columns:1fr;
+  gap:12px;margin-top:16px;
+}
+@media(min-width:700px){ .grid-3{grid-template-columns:repeat(3,1fr)} }
+
+.section-title{font-weight:700;margin-bottom:8px}
+.list{list-style:none;padding:0;margin:0}
+.list li{padding:6px 0;border-bottom:1px dashed #f1f3f8;font-size:14px;color:var(--muted)}
+
+/* Modal */
+.modal-backdrop{
+  position:fixed;inset:0;background:rgba(0,0,0,0.35);display:none;align-items:center;justify-content:center;padding:20px;z-index:9999;
+}
+.modal{
+  background:#fff;border-radius:10px;padding:16px;max-width:600px;width:100%;box-shadow:0 10px 40px rgba(10,20,50,0.3)
+}
+.modal .modal-header{display:flex;justify-content:space-between;align-items:center}
+.modal .fees-list{margin-top:12px}
+
+/* messages */
+.toast{position:fixed;right:20px;bottom:20px;padding:12px 16px;border-radius:8px;background:#0b5cff;color:#fff;box-shadow:0 6px 20px rgba(11,92,255,0.12);display:none;z-index:10000}
+.toast.err{background:#e43d3d}
+.footer{margin-top:20px;text-align:center;color:var(--muted);font-size:13px;padding:10px}

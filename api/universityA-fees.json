@@ -1,0 +1,8 @@
+{
+  "universityId": "uniA",
+  "fees": [
+    {"course":"B.Tech Computer Science", "range":"₹2.0L - ₹3.5L per year"},
+    {"course":"MBA - Finance", "range":"₹1.5L - ₹2.5L per year"},
+    {"course":"BBA - Marketing", "range":"₹0.9L - ₹1.6L per year"}
+  ]
+}
